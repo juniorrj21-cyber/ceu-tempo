@@ -2,8 +2,9 @@
 (function () {
 'use strict';
 
-const VERSION = '1.5';
+const VERSION = '1.6';
 const CHANGELOG = [
+  ['1.6', '17/12/2026', 'Agora com instalador (Ceu-Tempo-Setup): o app fica instalado em lugar fixo, com atalho no Menu Iniciar e na Área de Trabalho, e o ícone fixado na barra de tarefas abre o app normalmente. Removido o remendo da cópia fixa da v1.5.'],
   ['1.5', '16/12/2026', 'Corrigido: o ícone fixado na barra de tarefas não abria mais o app depois de fechado ("procurar o app"). O app agora mantém uma cópia fixa em %LOCALAPPDATA%\\Ceu\\Ceu.exe, que é o que a barra abre; versões novas atualizam essa cópia sozinhas.'],
   ['1.4', '26/11/2026', 'Texto do vento sem o "de": "Vento 14 km/h sudeste", no mesmo padrão de "Umidade 64%".'],
   ['1.3', '26/11/2026', 'Texto do vento sem "vindo do": agora "Vento de 14 km/h sudeste" (card principal e cartão de detalhes).'],
