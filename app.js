@@ -2,8 +2,9 @@
 (function () {
 'use strict';
 
-const VERSION = '1.4';
+const VERSION = '1.5';
 const CHANGELOG = [
+  ['1.5', '16/12/2026', 'Corrigido: o ícone fixado na barra de tarefas não abria mais o app depois de fechado ("procurar o app"). O app agora mantém uma cópia fixa em %LOCALAPPDATA%\\Ceu\\Ceu.exe, que é o que a barra abre; versões novas atualizam essa cópia sozinhas.'],
   ['1.4', '26/11/2026', 'Texto do vento sem o "de": "Vento 14 km/h sudeste", no mesmo padrão de "Umidade 64%".'],
   ['1.3', '26/11/2026', 'Texto do vento sem "vindo do": agora "Vento de 14 km/h sudeste" (card principal e cartão de detalhes).'],
   ['1.2', '26/11/2026', 'Cartão de detalhes do vento agora mostra a frase completa: "Vento de 14 km/h vindo do sudeste", com as rajadas embaixo.'],
